@@ -1,0 +1,83 @@
+<!---- Admin dashboard-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sports Buddy Admin Panel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+  <h1>Admin Panel</h1>
+
+   <!-- EVENTS SECTION -->
+  <section>
+    <h2>Manage Events</h2>
+    <form id="eventForm">
+      <label for="eventName">Event Name</label>
+      <input type="text" id="eventName" required />
+
+      <label for="eventCategory">Category</label>
+      <input type="text" id="eventCategory" required />
+
+      <label for="eventCity">City</label>
+      <input type="text" id="eventCity" required />
+
+      <label for="eventArea">Area</label>
+      <input type="text" id="eventArea" required />
+
+      <button type="submit">Add / Update Event</button>
+    </form>
+    <ul id="eventList"></ul>
+  </section>
+   <!-- CATEGORIES SECTION -->
+  <section>
+    <h2>Manage Categories</h2>
+    <form id="categoryForm">
+      <label for="categoryName">Category Name</label>
+      <input type="text" id="categoryName" required />
+      <button type="submit">Add / Update Category</button>
+    </form>
+    <ul id="categoryList"></ul>
+  </section>
+
+ <!-- CITIES SECTION -->
+  <section>
+    <h2>Manage Cities</h2>
+    <form id="cityForm">
+      <label for="cityName">City Name</label>
+      <input type="text" id="cityName" required />
+      <button type="submit">Add / Update City</button>
+    </form>
+    <ul id="cityList"></ul>
+  </section>
+ 
+ 
+
+   <!-- AREAS SECTION -->
+  <section>
+    <h2>Manage Areas</h2>
+    <form id="areaForm">
+      <label for="areaName">Area Name</label>
+      <input type="text" id="areaName" required />
+      <button type="submit">Add / Update Area</button>
+    </form>
+    <ul id="areaList">
+         <!-- Area items will be appended here dynamically -->
+    </ul>
+  </section>
+
+
+  <!-- Logs -->
+  <section>
+    <h2>Action Logs</h2>
+    <ul id="logList"></ul>
+  </section>
+
+   <!-- Link to admin.js where all Firebase & CRUD logic resides -->
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

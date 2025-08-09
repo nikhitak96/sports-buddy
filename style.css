@@ -1,0 +1,119 @@
+/* style.css */
+
+/* Body and general text styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Main title */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2c3e50;
+}
+
+/* Section headings */
+h2 {
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 8px;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  color: #2980b9;
+}
+
+/* Forms styling */
+form {
+  margin-bottom: 20px;
+  background: white;
+  padding: 15px 20px;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  max-width: 400px;
+}
+
+/* Labels for inputs */
+label {
+  display: block;
+  margin: 10px 0 6px 0;
+  font-weight: 600;
+}
+
+/* Text input fields */
+input[type="text"] {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 16px;
+  border: 1.5px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+/* Input focus effect */
+input[type="text"]:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+/* Buttons style */
+button {
+  margin-top: 15px;
+  padding: 10px 16px;
+  background-color: #3498db;
+  border: none;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+/* Button hover */
+button:hover {
+  background-color: #2980b9;
+}
+
+/* Unordered lists styling */
+ul {
+  list-style: none;
+  padding-left: 0;
+  max-width: 600px;
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* List items style */
+ul li {
+  padding: 10px 15px;
+  border-bottom: 1px solid #ddd;
+  font-size: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Last list item - no border */
+ul li:last-child {
+  border-bottom: none;
+}
+
+/* Buttons inside list items (edit/delete icons) */
+ul li button {
+  margin-left: 8px;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: #555;
+  transition: color 0.3s ease;
+}
+
+/* Hover effect for edit/delete buttons */
+ul li button:hover {
+  color: #e74c3c;
+}
